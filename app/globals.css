@@ -1,0 +1,81 @@
+@import "tailwindcss";
+@import "@fortawesome/fontawesome-free/css/all.min.css";
+@import "@fontsource-variable/plus-jakarta-sans";
+@import "@fontsource-variable/open-sans";
+
+:root {
+  --background: #ffffff;
+  --foreground: #000000;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-mypurple: #834bfb;
+  --color-mypurple2: #a67bfc;
+  --color-baticloud1: #7d43fb;
+  --color-baticloud2: #ad68db;
+  --color-baticloud3: #f7a8ab;
+  --color-mygrey: #636d7b;
+  --color-mybackground: #f8f8f8;
+  --color-myblue1: #2b89f9;
+  --color-myblue2: #e3f0ff;
+  --color-myblue3: #eff6ff;
+  --color-mygreen1: #39b2ae;
+  --color-mygreen2: #c2fff4;
+  --color-mygreen3: #e6fffc;
+  --color-myviolet1: #834bfb;
+  --color-myviolet2: #ebe2ff;
+  --color-myviolet3: #f7f4ff;
+  --color-myorange1: #fcb570;
+  --color-myorange2: #ffe4ca;
+  --color-myorange3: #fff2e5;
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  --font-jakarta: "Plus Jakarta Sans Variable", sans-serif;
+  --font-open: "Open Sans Variable", sans-serif;
+}
+
+/* @media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+} */
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+}
+
+.custom-select {
+  /* appearance: none; */
+  /* -moz-appearance: none; */
+  background-color: transparent;
+  border: none;
+  margin: 0;
+  cursor: pointer;
+  position: relative;
+  width: 100%;
+}
+
+/* global.css */
+.scrollbar {
+  scrollbar-width: thin; /* Firefox */
+  scrollbar-color: #834BFB #F3F3F3; /* thumb track */
+}
+
+.scrollbar::-webkit-scrollbar {
+  width: 8px; /* Chrome, Edge, Safari */
+  display: block; /* force affichage */
+}
+
+.scrollbar::-webkit-scrollbar-thumb {
+  background-color: #834BFB;
+  border-radius: 9999px;
+}
+
+.scrollbar::-webkit-scrollbar-track {
+  background: #F3F3F3;
+  border-radius: 9999px;
+}
